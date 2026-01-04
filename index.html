@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flipkart Style Page</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #f5f5f5;
+        }
+        .banner {
+            background: #fff3e0;
+            padding: 40px;
+            border-radius: 10px;
+        }
+        .product-card img {
+            height: 180px;
+            object-fit: contain;
+        }
+        footer {
+            background: #212529;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary px-3">
+        <a class="navbar-brand fw-bold" href="#">Flipkart</a>
+
+        <div class="collapse navbar-collapse">
+            <form class="d-flex mx-auto w-50">
+                <input class="form-control me-2" type="search" placeholder="Search for products">
+                <button class="btn btn-light">Search</button>
+            </form>
+        </div>
+
+        <button class="btn btn-warning ms-2">Cart (0)</button>
+    </nav>
+
+    <!--BANNER-->
+    <div class="container my-4">
+        <div class="banner text-center">
+            <h1 class="fw-bold">Trendy Fashion</h1>
+            <p class="fs-5">Up to 50% Off - Don't Miss the Deal</p>
+            <button class="btn btn-danger">Shop Now</button>
+        </div>
+    </div>
+
+    <!--PRODUCTS SECTION-->
+    <div class="container my-5">
+        <h3 class="mb-4">Top Deals on Electronics</h3>
+        <div class="row g-4">
+
+            <!--Product 1-->
+            <div class="col-md-3">
+                <div class="card product-card text-center p-3">
+                    <img src="https://cdn.beebom.com/mobile/samsung-galaxy-s24-ultra/samsung-galaxy-s24-ultra-front-back-7.png" class="card-img-top">
+                    <div class="card-body">
+                        <h6 class="card-title">Samsung Galaxy S24</h6>
+                        <p class="text-success fw-bold">₹89,999</p>
+                        <button class="btn btn-primary btn-sm">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <!--Product 2-->
+            <div class="col-md-3">
+                <div class="card product-card text-center p-3">
+                    <img src="https://rukminim2.flixcart.com/image/480/640/xif0q/computer/0/2/g/15-eg3036tu-thin-and-light-laptop-hp-original-imahyq4n8ysebeh6.jpeg?q=90">
+                    <div class="card-body">
+                        <h6 class="card-title">HP Pavilion 15</h6>
+                        <p class="text-success fw-bold">₹62,499</p>
+                        <button class="btn btn-primary btn-sm">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <!--Product 3-->
+            <div class="col-md-3">
+                <div class="card product-card text-center p-3">
+                    <img src="https://calcetto.in/cdn/shop/files/DSC_8813.jpg?v=1744199596&width=1500">
+                    <div class="card-body">
+                        <h6 class="card-title">Running Shoes</h6>
+                        <p class="text-success fw-bold">₹1,299</p>
+                        <button class="btn btn-primary btn-sm">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <!--Product 4-->
+            <div class="col-md-3">
+                <div class="card product-card text-center p-3">
+                    <img src="https://m.media-amazon.com/images/I/61pIzNaNRWL.jpg">
+                    <div class="card-body">
+                        <h6 class="card-title">Smart Watch</h6>
+                        <p class="text-success fw-bold">₹2,499</p>
+                        <button class="btn btn-primary btn-sm">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+    </div>
+
+    <!--FOOTER-->
+    <footer>
+        © 2026 Flipkart | Designed for Learning
+    </footer>
+
+    <!--Bootstrap JS CDN-->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
